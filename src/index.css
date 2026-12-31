@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@theme { --color-pink:#F055A5; --color-lemon:#FABE37; --color-lime:#CCD537; --color-violet:#7A88FE; --color-orange:#FF9B28; --color-blue:#BFDFF3; --color-ink:#343344; --font-sans:"Plus Jakarta Sans",system-ui,sans-serif; --font-arab:"Amiri",serif; }
+body{background:#FFFDF9;color:#343344}
+.dark body,body.dark{background:#20202b;color:#f4f3fa}
+button,select,input{min-height:44px;border:1px solid #8585964d;border-radius:14px;padding:8px 12px}
+select option{color:#343344}
